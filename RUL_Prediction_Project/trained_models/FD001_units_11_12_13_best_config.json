@@ -1,0 +1,15 @@
+{
+    "num_features": 21,
+    "hidden_size": 256,
+    "num_lstms": 4,
+    "window_size": 30,
+    "num_epochs": 1000,
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "target_scaler_min": [
+        0.0
+    ],
+    "target_scaler_max": [
+        125.0
+    ]
+}
